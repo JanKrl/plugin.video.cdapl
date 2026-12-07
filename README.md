@@ -28,10 +28,24 @@ Community fork wtyczki **CDA.pl + CDA TV** bazujący na wersji `1.14` (`plugin.v
 
 ## Instalacja w Kodi
 
-1. Pobierz plik **`plugin.video.cdapl-1.15.zip`** z zakładki [**Releases**](https://github.com/JanKrl/plugin.video.cdapl/releases).
+### Opcja 1: Z repozytorium Kodi (zalecana – automatyczne aktualizacje)
+
+1. W Kodi przejdź do **Ustawienia (ikona koła zębatego) → Menedżer plików → Dodaj źródło** i wpisz adres:
+   `https://jankrl.github.io/plugin.video.cdapl/`
+   (np. pod nazwą `cdapl`).
+2. Przejdź do **Dodatki → Instaluj z pliku ZIP**, wybierz dodane źródło `cdapl` i zainstaluj **`repository.jankrl.cdapl-1.0.0.zip`**.
+3. Następnie wejdź w **Dodatki → Instaluj z repozytorium → JanKrl CDA.pl Repository → Wtyczki wideo → CDA.pl + CDA TV → Zainstaluj**.
+4. Wtyczka będzie automatycznie pobierać aktualizacje przy kolejnych wydaniach.
+
+### Opcja 2: Ręczna instalacja z pliku ZIP
+
+1. Pobierz plik **`plugin.video.cdapl-1.15.zip`** z zakładki [**Releases**](https://github.com/JanKrl/plugin.video.cdapl/releases) (lub bezpośrednio z `https://jankrl.github.io/plugin.video.cdapl/`).
 2. W Kodi przejdź do: **Dodatki → Instaluj z pliku ZIP** (*Add-ons → Install from zip file*) i wskaż pobrany plik `.zip`.
-3. Dla materiałów ze strumieniem adaptacyjnym (HLS / DASH) upewnij się, że w Kodi zainstalowany i włączony jest dodatek binarny **`inputstream.adaptive`** (VideoPlayer InputStream).
-4. W ustawieniach wtyczki wpisz dane swojego konta CDA.
+
+### Konfiguracja po instalacji
+
+- Dla materiałów ze strumieniem adaptacyjnym (HLS / DASH) upewnij się, że w Kodi zainstalowany i włączony jest dodatek binarny **`inputstream.adaptive`** (VideoPlayer InputStream).
+- W ustawieniach wtyczki wpisz dane swojego konta CDA.
 
 ---
 

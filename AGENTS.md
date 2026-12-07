@@ -57,7 +57,8 @@ Instructions for AI coding agents working on this repository.
     - `plugin://plugin.video.cdapl/?mode=szukaj_query&url=https%3A%2F%2Fwww.cda.pl%2Fvideo%2F234199727b`
     - `plugin://plugin.video.cdapl/?mode=watch_history`
   - Inspect `kodi.log` for Python `EXCEPTION` / `Traceback` or `GetDirectory - Error`.
-- **Creating a release zip:**
+- **Creating a release & GitHub Pages deployment:**
   1. Bump `version` in `addon.xml` and prepend release notes in `changelog.txt`.
-  2. Package into `plugin.video.cdapl-<version>.zip` containing a single top-level `plugin.video.cdapl/` directory (excluding `.git`, `.gitignore`, `AGENTS.md` if desired or keep docs, and always excluding `__pycache__`, `*.pyc`, `*.bak`, `*.zip`).
-  3. Create a GitHub Release (`gh release create v<version> ...`) with the `.zip` attached.
+  2. GitHub Actions (`.github/workflows/kodi-repo.yml`) automatically runs `.github/scripts/build_kodi_repo.py` on every push to `main` and every published GitHub Release, rebuilding `plugin.video.cdapl-<version>.zip`, `repository.jankrl.cdapl-1.0.0.zip`, `addons.xml`, `addons.xml.md5`, and `index.html` and deploying them to GitHub Pages (`https://jankrl.github.io/plugin.video.cdapl/`).
+  3. To test the Kodi repo build locally: `python3 -B .github/scripts/build_kodi_repo.py --out /tmp/kodi_site`.
+  4. For GitHub Releases, attach `plugin.video.cdapl-<version>.zip` (`gh release create v<version> ...`) containing a single top-level `plugin.video.cdapl/` directory (excluding `.git`, `.github`, `.gitignore`, `__pycache__`, `*.pyc`, `*.bak`, `*.zip`, `site`, `dist`).
