@@ -19,7 +19,7 @@ from contextlib import closing
 
 import xbmcaddon, xbmc
 
-addon = xbmcaddon.Addon('plugin.video.cdaplMB')
+addon = xbmcaddon.Addon('plugin.video.cdapl')
 proxyport = addon.getSetting('proxyport')
 import requests
 import sys

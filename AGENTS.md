@@ -6,7 +6,7 @@ Instructions for AI coding agents working on this repository.
 
 - **Project:** Kodi 21+ (Python 3) video addon for CDA.pl and CDA TV (`CDA.pl + CDA TV`).
 - **Lineage & License:** Community fork of `mbebe/blomqvist` (`plugin.video.cdaplMB` v1.14), licensed under **GNU General Public License v2** (`LICENSE.txt`). Preserve license headers/files and attribution to `mbebe`.
-- **Addon ID vs. Repo Name:** The GitHub repository is `plugin.video.cdapl`, while the internal Kodi addon ID in `addon.xml` (`id="plugin.video.cdaplMB"`), `plugin://plugin.video.cdaplMB/` URLs, and the top-level directory inside release `.zip` packages intentionally remain `plugin.video.cdaplMB` so upgrades preserve existing Kodi settings and history in `userdata/addon_data/plugin.video.cdaplMB/`.
+- **Addon ID & Repo Name:** Both the GitHub repository and the Kodi addon ID in `addon.xml` (`id="plugin.video.cdapl"`), `plugin://plugin.video.cdapl/` URLs, and the top-level directory inside release `.zip` packages are `plugin.video.cdapl`.
 
 ## Repository Layout
 
@@ -51,13 +51,13 @@ Instructions for AI coding agents working on this repository.
   ```
 - **Runtime testing (if connected to a Kodi device over ADB/JSON-RPC):**
   - Test directory routes via Kodi JSON-RPC `Files.GetDirectory`:
-    - `plugin://plugin.video.cdaplMB/`
-    - `plugin://plugin.video.cdaplMB/?mode=search`
-    - `plugin://plugin.video.cdaplMB/?mode=szukaj_query&url=sg1+10x19`
-    - `plugin://plugin.video.cdaplMB/?mode=szukaj_query&url=https%3A%2F%2Fwww.cda.pl%2Fvideo%2F234199727b`
-    - `plugin://plugin.video.cdaplMB/?mode=watch_history`
+    - `plugin://plugin.video.cdapl/`
+    - `plugin://plugin.video.cdapl/?mode=search`
+    - `plugin://plugin.video.cdapl/?mode=szukaj_query&url=sg1+10x19`
+    - `plugin://plugin.video.cdapl/?mode=szukaj_query&url=https%3A%2F%2Fwww.cda.pl%2Fvideo%2F234199727b`
+    - `plugin://plugin.video.cdapl/?mode=watch_history`
   - Inspect `kodi.log` for Python `EXCEPTION` / `Traceback` or `GetDirectory - Error`.
 - **Creating a release zip:**
   1. Bump `version` in `addon.xml` and prepend release notes in `changelog.txt`.
-  2. Package into `plugin.video.cdaplMB-<version>.zip` containing a single top-level `plugin.video.cdaplMB/` directory (excluding `.git`, `.gitignore`, `AGENTS.md` if desired or keep docs, and always excluding `__pycache__`, `*.pyc`, `*.bak`, `*.zip`).
+  2. Package into `plugin.video.cdapl-<version>.zip` containing a single top-level `plugin.video.cdapl/` directory (excluding `.git`, `.gitignore`, `AGENTS.md` if desired or keep docs, and always excluding `__pycache__`, `*.pyc`, `*.bak`, `*.zip`).
   3. Create a GitHub Release (`gh release create v<version> ...`) with the `.zip` attached.

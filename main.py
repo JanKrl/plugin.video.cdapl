@@ -34,7 +34,7 @@ import time
 base_url = sys.argv[0]
 addon_handle = int(sys.argv[1])
 params = dict(parse_qsl(sys.argv[2][1:]))
-addon = xbmcaddon.Addon(id='plugin.video.cdaplMB')
+addon = xbmcaddon.Addon(id='plugin.video.cdapl')
 
 PATH            = addon.getAddonInfo('path')
 try:
@@ -723,7 +723,7 @@ def listM3U():
         chName=c['title']
         cid=c['number']
         img=c['logo_light']
-        data += '#EXTINF:0 tvg-id="%s" tvg-logo="%s" group-title="CDA" ,%s\nplugin://plugin.video.cdaplMB?mode=play_tv&cid=%s\n' %(chName,img,chName,cid)
+        data += '#EXTINF:0 tvg-id="%s" tvg-logo="%s" group-title="CDA" ,%s\nplugin://plugin.video.cdapl?mode=play_tv&cid=%s\n' %(chName,img,chName,cid)
     
     f = xbmcvfs.File(path_m3u + file_name, 'w')
     f.write(data)
