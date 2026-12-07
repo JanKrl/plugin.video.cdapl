@@ -15,9 +15,9 @@
   <language></language>
   <platform>all</platform>
   <license>GNU GENERAL PUBLIC LICENSE. Version 2, June 1991</license>
-  <forum>https://github.com/JanKrl/plugin.video.cdaplMB/issues</forum>
-  <website>https://github.com/JanKrl/plugin.video.cdaplMB</website>
-  <source>https://github.com/JanKrl/plugin.video.cdaplMB</source>
+  <forum>https://github.com/JanKrl/plugin.video.cdapl/issues</forum>
+  <website>https://github.com/JanKrl/plugin.video.cdapl</website>
+  <source>https://github.com/JanKrl/plugin.video.cdapl</source>
   <assets>
     <icon>icon.png</icon>
     <fanart>fanart.jpg</fanart>

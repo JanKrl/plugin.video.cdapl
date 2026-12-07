@@ -1,6 +1,6 @@
-# plugin.video.cdaplMB (CDA.pl + CDA TV dla Kodi)
+# plugin.video.cdapl (CDA.pl + CDA TV dla Kodi)
 
-Community fork wtyczki **CDA.pl + CDA TV (`plugin.video.cdaplMB`)** bazujący na wersji `1.14` autorstwa **mbebe** ([mbebe/blomqvist](https://github.com/mbebe/blomqvist)), udostępniany na licencji **GNU General Public License v2** (szczegóły w `LICENSE.txt`).
+Community fork wtyczki **CDA.pl + CDA TV** bazujący na wersji `1.14` autorstwa **mbebe** ([mbebe/blomqvist](https://github.com/mbebe/blomqvist)), udostępniany na licencji **GNU General Public License v2** (szczegóły w `LICENSE.txt`). Wewnętrzne ID dodatku w Kodi pozostaje `plugin.video.cdaplMB`, aby aktualizacje zachowywały ustawienia i historię istniejących instalacji.
 
 > *English note:* Community fork of `plugin.video.cdaplMB` v1.14 by `mbebe` under GNU GPL v2, adding adaptive HLS playback fallback (`quality_adaptive` + `inputstream.adaptive`), search bugfixes, smart episode format expansion (`10x19` → `s10e19`), direct CDA URL/ID lookup, search history, and recently watched history.
 
@@ -28,7 +28,7 @@ Community fork wtyczki **CDA.pl + CDA TV (`plugin.video.cdaplMB`)** bazujący na
 
 ## Instalacja w Kodi
 
-1. Pobierz plik **`plugin.video.cdaplMB-1.15.zip`** z zakładki [**Releases**](https://github.com/JanKrl/plugin.video.cdaplMB/releases).
+1. Pobierz plik **`plugin.video.cdaplMB-1.15.zip`** z zakładki [**Releases**](https://github.com/JanKrl/plugin.video.cdapl/releases).
 2. W Kodi przejdź do: **Dodatki → Instaluj z pliku ZIP** (*Add-ons → Install from zip file*) i wskaż pobrany plik `.zip`.
 3. Dla materiałów ze strumieniem adaptacyjnym (HLS / DASH) upewnij się, że w Kodi zainstalowany i włączony jest dodatek binarny **`inputstream.adaptive`** (VideoPlayer InputStream).
 4. W ustawieniach wtyczki wpisz dane swojego konta CDA.
